@@ -1,0 +1,21 @@
+export const profileData = {
+  name: "Nguyễn Văn Tài",
+  birthYear: 2005,
+  role: "Software Engineering Student",
+  university: "VKU",
+  major: "Software Engineering",
+  startYear: 2023,
+  graduationYear: 2027,
+  email: "nguyenvantaimessi@gmail.com",
+  github: "https://github.com/nguyenvantai12",
+  focus: [
+    "Software Engineering",
+    "AI",
+    "Machine Learning",
+    "Deep Learning",
+    "LLM",
+    "AI Agent",
+  ],
+  description: "Tôi là sinh viên Kỹ thuật phần mềm tại VKU, yêu thích phát triển phần mềm và khám phá các công nghệ Artificial Intelligence, Machine Learning và LLM/AI Agent.",
+  shortDescription: "Modern Software Engineering Student with a strong interest in AI.",
+};
